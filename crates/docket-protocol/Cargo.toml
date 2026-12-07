@@ -1,0 +1,19 @@
+[package]
+name         = "docket-protocol"
+description  = "Pure domain and wire protocol types for Docket, shared with Sheprd and agent tooling."
+edition.workspace      = true
+license-file.workspace = true
+publish.workspace      = true
+repository.workspace   = true
+rust-version.workspace = true
+version.workspace      = true
+
+[lints]
+workspace = true
+
+[dependencies]
+chrono.workspace     = true
+serde.workspace      = true
+serde_json.workspace = true
+thiserror.workspace  = true
+uuid.workspace       = true

@@ -1,0 +1,24 @@
+[package]
+name         = "docket-cli"
+description  = "Command-line interface for Docket — used by humans, CI pipelines, and coding agents."
+edition.workspace      = true
+license-file.workspace = true
+publish.workspace      = true
+repository.workspace   = true
+rust-version.workspace = true
+version.workspace      = true
+
+[[bin]]
+name = "docket"
+path = "src/main.rs"
+
+[lints]
+workspace = true
+
+[dependencies]
+anyhow.workspace          = true
+clap.workspace            = true
+docket-protocol.workspace = true
+serde.workspace           = true
+serde_json.workspace      = true
+thiserror.workspace       = true
